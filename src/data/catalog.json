@@ -1,0 +1,1692 @@
+{
+ "products": [
+  {
+   "slug": "kurtka-dvustoronnyaya",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Двусторонняя зимняя куртка",
+    "kz": "Екі жақты қысқы күрте"
+   },
+   "price": 139000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Зимняя куртка с наполнителем из верблюжьего пуха, которую можно носить на обе стороны: глубокий тёмно-синий или нежный шалфей.",
+    "kz": "Түйе мамығымен толтырылған, екі жағымен киюге болатын қысқы күрте: қою көк немесе нәзік шалфей."
+   },
+   "details": [
+    {
+     "ru": "Наполнитель: верблюжий пух",
+     "kz": "Толтырғышы: түйе мамығы"
+    },
+    {
+     "ru": "Сезон: зима",
+     "kz": "Маусым: қыс"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий / шалфей",
+      "kz": "Қою көк / шалфей"
+     },
+     "hex": "#26324c",
+     "photos": [
+      "DgUzRYOASem_f5",
+      "DgUzRYOASem_f6",
+      "DgUzRYOASem_f2",
+      "DgUzRYOASem_f7",
+      "DgUzRYOASem_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DgUzRYOASem_f5",
+    "DgUzRYOASem_f6",
+    "DgUzRYOASem_f2",
+    "DgUzRYOASem_f7",
+    "DgUzRYOASem_f8"
+   ],
+   "source": "DgUzRYOASem",
+   "date": "2026-11-29",
+   "isNew": true
+  },
+  {
+   "slug": "keip-alpaka",
+   "cat": "outer",
+   "fabric": "alpaca",
+   "name": {
+    "ru": "Графитовый кейп из шерсти и альпаки",
+    "kz": "Жүн мен альпакадан графит кейп"
+   },
+   "price": 145000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46–52"
+   ],
+   "lead": {
+    "ru": "Мягкий кейп oversize из шерсти и альпаки на шёлковой подкладке: благородная фактура, лаконичный силуэт и эстетика quiet luxury.",
+    "kz": "Жібек астарлы жүн мен альпакадан тігілген oversize кейп: асыл фактура, қарапайым силуэт және quiet luxury эстетикасы."
+   },
+   "details": [
+    {
+     "ru": "Модель oversize, 46–52",
+     "kz": "Oversize модель, 46–52"
+    },
+    {
+     "ru": "Подклад — 100% шёлк",
+     "kz": "Астары — 100% жібек"
+    }
+   ],
+   "colors": [
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графит",
+      "kz": "Графит"
+     },
+     "hex": "#5d5d60",
+     "photos": [
+      "De_g5cqAO1__f4",
+      "De_g5cqAO1__f5",
+      "De_g5cqAO1__f2",
+      "De_g5cqAO1__f8"
+     ]
+    }
+   ],
+   "photos": [
+    "De_g5cqAO1__f4",
+    "De_g5cqAO1__f5",
+    "De_g5cqAO1__f2",
+    "De_g5cqAO1__f8"
+   ],
+   "source": "De_g5cqAO1_",
+   "date": "2026-11-03",
+   "isNew": true
+  },
+  {
+   "slug": "palto-sherst-kashemir",
+   "cat": "outer",
+   "fabric": "wool_cashmere",
+   "name": {
+    "ru": "Пальто из шерсти и кашемира",
+    "kz": "Жүн мен кашемир пальто"
+   },
+   "price": 135000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–52",
+    "54"
+   ],
+   "lead": {
+    "ru": "Длинное пальто халатного кроя с поясом из шерсти с кашемиром — тёплая классика, которая делает образ дорогим.",
+    "kz": "Жүн мен кашемирден тігілген белбеулі ұзын пальто — образды қымбат ететін жылы классика."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "pearl",
+     "name": {
+      "ru": "Жемчужно-серый",
+      "kz": "Інжу-сұр"
+     },
+     "hex": "#d7d8d6",
+     "photos": [
+      "DeRhadOA_Kt_f9",
+      "DeRhadOA_Kt_f4",
+      "DeRhadOA_Kt_f1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeRhadOA_Kt_f6",
+      "DeRhadOA_Kt_f3",
+      "DeRhadOA_Kt_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeRhadOA_Kt_f9",
+    "DeRhadOA_Kt_f4",
+    "DeRhadOA_Kt_f1",
+    "DeRhadOA_Kt_f6",
+    "DeRhadOA_Kt_f3",
+    "DeRhadOA_Kt_f5"
+   ],
+   "source": "DeRhadOA_Kt",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "palto-dvubortnoe",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Двубортное пальто из 100% шерсти",
+    "kz": "100% жүннен екі қатар түймелі пальто"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Укороченное двубортное пальто из 100% шерсти без подклада — свободный крой, который легко носить с брюками и джинсами.",
+    "kz": "Астарсыз 100% жүннен тігілген қысқа екі қатар түймелі пальто — шалбар мен джинсымен оңай киілетін еркін пішім."
+   },
+   "details": [
+    {
+     "ru": "Без подклада",
+     "kz": "Астарсыз"
+    },
+    {
+     "ru": "Размеры S, M, L (42–48)",
+     "kz": "Өлшемдері S, M, L (42–48)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый",
+      "kz": "Сұр"
+     },
+     "hex": "#7d7e80",
+     "photos": [
+      "DeyVcd5g767_f2",
+      "DeyVcd5g767_f0",
+      "DeyVcd5g767_f3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Тёмно-серый",
+      "kz": "Қою сұр"
+     },
+     "hex": "#2c2d30",
+     "photos": [
+      "DeyVcd5g767_f7",
+      "DeyVcd5g767_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeyVcd5g767_f2",
+    "DeyVcd5g767_f0",
+    "DeyVcd5g767_f3",
+    "DeyVcd5g767_f7",
+    "DeyVcd5g767_f8"
+   ],
+   "source": "DeyVcd5g767",
+   "date": "2026-10-23",
+   "isNew": false
+  },
+  {
+   "slug": "palto-uteplennoe-poyas",
+   "cat": "outer",
+   "fabric": "wool_blend",
+   "name": {
+    "ru": "Утеплённое пальто с поясом",
+    "kz": "Белбеулі жылы пальто"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Пальто прямого кроя на подкладе с добавлением шерсти и пояском. Акцент на объёмные плечи делает модель особенно стильной.",
+    "kz": "Жүн қосылған, астарлы, белбеулі тік пішімді пальто. Көлемді иық модельге ерекше стиль береді."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#18181a",
+     "photos": [
+      "DevUgR-oxQH_f1",
+      "DevUgR-oxQH_f3",
+      "DevUgR-oxQH_f4"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графит",
+      "kz": "Графит"
+     },
+     "hex": "#4c4d50",
+     "photos": [
+      "DevUgR-oxQH_f9",
+      "DevUgR-oxQH_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DevUgR-oxQH_f1",
+    "DevUgR-oxQH_f3",
+    "DevUgR-oxQH_f4",
+    "DevUgR-oxQH_f9",
+    "DevUgR-oxQH_f7"
+   ],
+   "source": "DevUgR-oxQH",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "trench-kofeinyi",
+   "cat": "outer",
+   "fabric": "wool_blend",
+   "name": {
+    "ru": "Тренч oversize кофейно-коричневый",
+    "kz": "Oversize тренч, кофе-қоңыр"
+   },
+   "price": 79000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46–52",
+    "54"
+   ],
+   "lead": {
+    "ru": "Стильный тренч oversize с поясом в кофейно-коричневом цвете. В составе ткани есть шерсть.",
+    "kz": "Кофе-қоңыр түсті белбеулі oversize тренч. Мата құрамында жүн бар."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "coffee",
+     "name": {
+      "ru": "Кофейно-коричневый",
+      "kz": "Кофе-қоңыр"
+     },
+     "hex": "#5b4a3e",
+     "photos": [
+      "Dfab6D3gqZE_f4",
+      "Dfab6D3gqZE_f6",
+      "Dfab6D3gqZE_f0",
+      "Dfab6D3gqZE_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfab6D3gqZE_f4",
+    "Dfab6D3gqZE_f6",
+    "Dfab6D3gqZE_f0",
+    "Dfab6D3gqZE_f9"
+   ],
+   "source": "Dfab6D3gqZE",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "trench-ukorochennyi",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Укороченный тренч с заниженным поясом",
+    "kz": "Төмен белбеулі қысқа тренч"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Одна модель — два настроения: застёгнутый, тренч похож на стильный бомбер, а с поясом на талии силуэт становится женственным и изящным.",
+    "kz": "Бір модель — екі көңіл-күй: түймеленгенде тренч стильді бомберге ұқсайды, ал белбеумен силуэт әйелдік әрі нәзік болады."
+   },
+   "details": [
+    {
+     "ru": "Onesize: 42–52",
+     "kz": "Onesize: 42–52"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый",
+      "kz": "Сұр"
+     },
+     "hex": "#8c8f94",
+     "photos": [
+      "DeFf2U2gLXq_f5",
+      "DeFf2U2gLXq_f6",
+      "DeFf2U2gLXq_f0",
+      "DeFf2U2gLXq_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeFf2U2gLXq_f5",
+    "DeFf2U2gLXq_f6",
+    "DeFf2U2gLXq_f0",
+    "DeFf2U2gLXq_f3"
+   ],
+   "source": "DeFf2U2gLXq",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "puhovik-seryi",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Пуховик на молнии, серый",
+    "kz": "Сыдырмалы сұр пуховик"
+   },
+   "price": 128000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Тёплый пуховик с высоким воротом и контрастной молнией — премиальное исполнение, лёгкий и актуальный на холодный сезон.",
+    "kz": "Биік жағалы, контраст сыдырмалы жылы пуховик — премиум орындалу, жеңіл әрі суық маусымға өзекті."
+   },
+   "details": [
+    {
+     "ru": "Размеры S–XL (42–50)",
+     "kz": "Өлшемдері S–XL (42–50)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый",
+      "kz": "Сұр"
+     },
+     "hex": "#5f6166",
+     "photos": [
+      "De4MQYJgY6Z_f2",
+      "De4MQYJgY6Z_f0",
+      "Dfj45msAc3M_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "De4MQYJgY6Z_f2",
+    "De4MQYJgY6Z_f0",
+    "Dfj45msAc3M_f1"
+   ],
+   "source": "Dfj45msAc3M",
+   "date": "2026-11-11",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-kashemir-puh",
+   "cat": "outer",
+   "fabric": "cashmere_down",
+   "name": {
+    "ru": "Куртка: кашемир и гусиный пух",
+    "kz": "Күрте: кашемир және қаз мамығы"
+   },
+   "price": 136000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Кашемир снаружи, натуральный гусиный пух внутри: идеальные лекала, безупречный крой и фурнитура премиального сегмента.",
+    "kz": "Сырты кашемир, іші табиғи қаз мамығы: мінсіз лекало, тамаша пішім және премиум фурнитура."
+   },
+   "details": [
+    {
+     "ru": "Размеры S–XL (42–50)",
+     "kz": "Өлшемдері S–XL (42–50)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Молочный",
+      "kz": "Сүт түсті"
+     },
+     "hex": "#e8e3d8",
+     "photos": [
+      "De4MQYJgY6Z_f3",
+      "De4MQYJgY6Z_f4",
+      "De4MQYJgY6Z_f5",
+      "Dfj45msAc3M_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "De4MQYJgY6Z_f3",
+    "De4MQYJgY6Z_f4",
+    "De4MQYJgY6Z_f5",
+    "Dfj45msAc3M_f3"
+   ],
+   "source": "De4MQYJgY6Z",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-stezhanaya-meh",
+   "cat": "outer",
+   "fabric": "down",
+   "name": {
+    "ru": "Стёганая куртка с меховым воротником",
+    "kz": "Жүн жағалы сырылған күрте"
+   },
+   "price": 120000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Стёганая куртка с поясом и съёмным меховым воротником — тепло, комфорт и элегантная эстетика.",
+    "kz": "Белбеулі, алынбалы жүн жағалы сырылған күрте — жылу, жайлылық және талғампаз эстетика."
+   },
+   "details": [
+    {
+     "ru": "Размеры S–XL (42–50)",
+     "kz": "Өлшемдері S–XL (42–50)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#1a1b1e",
+     "photos": [
+      "De4MQYJgY6Z_f6",
+      "Dfj45msAc3M_f5",
+      "De4MQYJgY6Z_f9",
+      "Dfj45msAc3M_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "De4MQYJgY6Z_f6",
+    "Dfj45msAc3M_f5",
+    "De4MQYJgY6Z_f9",
+    "Dfj45msAc3M_f6"
+   ],
+   "source": "De4MQYJgY6Z",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kosuha-eko-kozha",
+   "cat": "outer",
+   "fabric": "eco_leather",
+   "name": {
+    "ru": "Косуха oversize из эко-кожи",
+    "kz": "Эко-былғарыдан oversize косуха"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Косуха из премиальной корейской эко-кожи: oversize-крой, слегка утеплённая модель. При правильном уходе долго сохраняет безупречный вид.",
+    "kz": "Премиум корей эко-былғарысынан косуха: oversize пішім, сәл жылытылған. Дұрыс күтсе, ұзақ уақыт мінсіз көрінеді."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "Det781Ogill_f2",
+      "Det781Ogill_f3"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Шоколад",
+      "kz": "Шоколад"
+     },
+     "hex": "#3d2a26",
+     "photos": [
+      "Det781Ogill_f5",
+      "Det781Ogill_f6",
+      "Det781Ogill_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Det781Ogill_f2",
+    "Det781Ogill_f3",
+    "Det781Ogill_f5",
+    "Det781Ogill_f6",
+    "Det781Ogill_f8"
+   ],
+   "source": "Det781Ogill",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-pidzhak-palazzo",
+   "cat": "suits",
+   "fabric": "wool_lurex",
+   "name": {
+    "ru": "Двойка: пиджак и брюки палаццо",
+    "kz": "Екілік: пиджак және палаццо шалбар"
+   },
+   "price": 89000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Пиджак свободного кроя с двубортной застёжкой и брюки палаццо со средней посадкой. Шерсть с деликатным люрексом — невероятно дорогой и элегантный образ.",
+    "kz": "Екі қатар түймелі еркін пиджак және орта отырғызылған палаццо шалбар. Нәзік люрексті жүн — қымбат әрі талғампаз образ."
+   },
+   "details": [
+    {
+     "ru": "Размеры S–XL (42–52, 54)",
+     "kz": "Өлшемдері S–XL (42–52, 54)"
+    },
+    {
+     "ru": "Длина брюк 117–118 см",
+     "kz": "Шалбар ұзындығы 117–118 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый меланж",
+      "kz": "Сұр меланж"
+     },
+     "hex": "#77777a",
+     "photos": [
+      "DgZ2pk3gY15_f4",
+      "DgZ2pk3gY15_f6",
+      "DgZ2pk3gY15_f3",
+      "DgZ2pk3gY15_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgZ2pk3gY15_f4",
+    "DgZ2pk3gY15_f6",
+    "DgZ2pk3gY15_f3",
+    "DgZ2pk3gY15_f1"
+   ],
+   "source": "DgZ2pk3gY15",
+   "date": "2026-12-01",
+   "isNew": true
+  },
+  {
+   "slug": "dvoika-kardigan-shal",
+   "cat": "suits",
+   "fabric": "wool",
+   "name": {
+    "ru": "Двойка: кардиган с шалевым воротом и брюки",
+    "kz": "Екілік: шалды жағалы кардиган және шалбар"
+   },
+   "price": 98000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Элегантная двойка из 100% натуральной шерсти: кардиган с контрастным кантом и лаконичные брюки — тепло и сдержанная роскошь.",
+    "kz": "100% табиғи жүннен талғампаз екілік: контраст жиекті кардиган және қарапайым шалбар — жылу мен ұстамды сән."
+   },
+   "details": [
+    {
+     "ru": "100% шерсть",
+     "kz": "100% жүн"
+    },
+    {
+     "ru": "S, M, L (42–48, 50)",
+     "kz": "S, M, L (42–48, 50)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#1f2c5a",
+     "photos": [
+      "DfzDldqg7Xn_f6",
+      "DfzDldqg7Xn_f3",
+      "DfzDldqg7Xn_f5"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый",
+      "kz": "Сұр"
+     },
+     "hex": "#6e7074",
+     "photos": [
+      "DfzDldqg7Xn_f9",
+      "Df2vZJDAj86_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfzDldqg7Xn_f6",
+    "DfzDldqg7Xn_f3",
+    "DfzDldqg7Xn_f5",
+    "DfzDldqg7Xn_f9",
+    "Df2vZJDAj86_f9"
+   ],
+   "source": "DfzDldqg7Xn",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "dvoika-kashemir-romb",
+   "cat": "suits",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашемировая двойка с ромбами",
+    "kz": "Ромб өрнекті кашемир екілік"
+   },
+   "price": 102000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Невероятно мягкая двойка из 100% кашемира: свитер с объёмным узором-ромбом и брюки в рубчик.",
+    "kz": "100% кашемирден тым жұмсақ екілік: ромб өрнекті свитер және рубчикті шалбар."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "camel",
+     "name": {
+      "ru": "Кэмел",
+      "kz": "Кэмел"
+     },
+     "hex": "#b27c4a",
+     "photos": [
+      "Df1g2QTgA7C_f2",
+      "Df1g2QTgA7C_f1",
+      "Df1g2QTgA7C_f5",
+      "Df1g2QTgA7C_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Df1g2QTgA7C_f2",
+    "Df1g2QTgA7C_f1",
+    "Df1g2QTgA7C_f5",
+    "Df1g2QTgA7C_f8"
+   ],
+   "source": "Df1g2QTgA7C",
+   "date": "2026-11-18",
+   "isNew": true
+  },
+  {
+   "slug": "dvoika-polo-sherst",
+   "cat": "suits",
+   "fabric": "wool",
+   "name": {
+    "ru": "Двойка: свитер-поло и брюки",
+    "kz": "Екілік: поло-свитер және шалбар"
+   },
+   "price": 99000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Свитер с воротником-поло и брюки из шерсти: благородная фактура и та самая база, которая выглядит дорого вне сезонов.",
+    "kz": "Поло жағалы свитер мен жүн шалбар: асыл фактура және маусымнан тыс қымбат көрінетін база."
+   },
+   "details": [
+    {
+     "ru": "100% шерсть",
+     "kz": "100% жүн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый",
+      "kz": "Сұр"
+     },
+     "hex": "#7c7e82",
+     "photos": [
+      "DfPc-0Sgdyx_f5",
+      "DfPc-0Sgdyx_f6",
+      "DfPc-0Sgdyx_f3",
+      "DfPc-0Sgdyx_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfPc-0Sgdyx_f5",
+    "DfPc-0Sgdyx_f6",
+    "DfPc-0Sgdyx_f3",
+    "DfPc-0Sgdyx_f8"
+   ],
+   "source": "DfPc-0Sgdyx",
+   "date": "2026-11-04",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-velvet",
+   "cat": "suits",
+   "fabric": "corduroy",
+   "name": {
+    "ru": "Вельветовый двубортный костюм",
+    "kz": "Екі қатар түймелі вельвет костюм"
+   },
+   "price": 83000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Двубортный пиджак и брючки на полурезинке из мягкого вельвета — благородная фактура, выразительный крой и стиль вне времени.",
+    "kz": "Жұмсақ вельветтен екі қатар түймелі пиджак пен жартылай резеңкелі шалбар — асыл фактура және мәңгілік стиль."
+   },
+   "details": [
+    {
+     "ru": "Размеры S–2XL (42–52)",
+     "kz": "Өлшемдері S–2XL (42–52)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "terracotta",
+     "name": {
+      "ru": "Терракота",
+      "kz": "Терракота"
+     },
+     "hex": "#8a2f2a",
+     "photos": [
+      "DfhQN0EAQke_f4",
+      "DfhQN0EAQke_f6",
+      "DfhQN0EAQke_f8",
+      "DerARArgexG_f1"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графит",
+      "kz": "Графит"
+     },
+     "hex": "#45474a",
+     "photos": [
+      "DerARArgexG_f8",
+      "DerARArgexG_f9",
+      "DerARArgexG_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DfhQN0EAQke_f4",
+    "DfhQN0EAQke_f6",
+    "DfhQN0EAQke_f8",
+    "DerARArgexG_f1",
+    "DerARArgexG_f8",
+    "DerARArgexG_f9",
+    "DerARArgexG_f2"
+   ],
+   "source": "DerARArgexG",
+   "date": "2026-10-19",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-shelk-kimono",
+   "cat": "suits",
+   "fabric": "silk",
+   "name": {
+    "ru": "Шёлковая двойка: пиджак-кимоно и брюки",
+    "kz": "Жібек екілік: кимоно-пиджак және шалбар"
+   },
+   "price": 87000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "44–52"
+   ],
+   "lead": {
+    "ru": "Двойка из 100% натурального шёлка на подкладе: элегантный верх в стиле кимоно и свободные брючки на комфортной резинке.",
+    "kz": "Астарлы 100% табиғи жібектен екілік: кимоно стиліндегі талғампаз үстіңгі бөлік және жайлы резеңкелі еркін шалбар."
+   },
+   "details": [
+    {
+     "ru": "На подкладе",
+     "kz": "Астарлы"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bronze",
+     "name": {
+      "ru": "Бронзовый",
+      "kz": "Қола түсті"
+     },
+     "hex": "#8a7560",
+     "photos": [
+      "De1oYCmge0u_f0",
+      "De1oYCmge0u_f2",
+      "De1oYCmge0u_f4",
+      "De1oYCmge0u_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "De1oYCmge0u_f0",
+    "De1oYCmge0u_f2",
+    "De1oYCmge0u_f4",
+    "De1oYCmge0u_f8"
+   ],
+   "source": "DfVNG4XgYYp",
+   "date": "2026-11-06",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-polozamok",
+   "cat": "suits",
+   "fabric": "wool_angora",
+   "name": {
+    "ru": "Двойка: свитер на полузамке и брюки",
+    "kz": "Екілік: жартылай сыдырмалы свитер және шалбар"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Свитер на полузамке и брючки с высокой посадкой на резинке. Нежная смесь шерсти и ангоры — тепло, мягко и выглядит дорого.",
+    "kz": "Жартылай сыдырмалы свитер және биік отырғызылған резеңкелі шалбар. Жүн мен ангораның нәзік қоспасы — жылы, жұмсақ әрі қымбат."
+   },
+   "details": [
+    {
+     "ru": "Onesize: 42–50",
+     "kz": "Onesize: 42–50"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#24346a",
+     "photos": [
+      "De_whyGgonN_f2",
+      "De_whyGgonN_f4",
+      "De_whyGgonN_f0"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковый",
+      "kz": "Зәйтүн"
+     },
+     "hex": "#5a5434",
+     "photos": [
+      "De_whyGgonN_f7",
+      "De_whyGgonN_f8"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочный",
+      "kz": "Сүт түсті"
+     },
+     "hex": "#efebe2",
+     "photos": [
+      "De_whyGgonN_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "De_whyGgonN_f2",
+    "De_whyGgonN_f4",
+    "De_whyGgonN_f0",
+    "De_whyGgonN_f7",
+    "De_whyGgonN_f8",
+    "De_whyGgonN_f9"
+   ],
+   "source": "De_whyGgonN",
+   "date": "2026-11-02",
+   "isNew": false
+  },
+  {
+   "slug": "troyka-poncho",
+   "cat": "skirts",
+   "fabric": "knit_cashmere",
+   "name": {
+    "ru": "Тройка: юбка, майка и пончо",
+    "kz": "Үштік: юбка, майка және пончо"
+   },
+   "price": 47000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–50"
+   ],
+   "lead": {
+    "ru": "Элегантная тройка с добавлением кашемира: юбка макси, майка и пончо. В белом, кофейном и жёлтом цветах.",
+    "kz": "Кашемир қосылған талғампаз үштік: макси юбка, майка және пончо. Ақ, кофе және сары түстерде."
+   },
+   "details": [
+    {
+     "ru": "Стандарт 42–48, 50",
+     "kz": "Стандарт 42–48, 50"
+    }
+   ],
+   "colors": [
+    {
+     "id": "ivory",
+     "name": {
+      "ru": "Айвори",
+      "kz": "Айвори"
+     },
+     "hex": "#ece4d2",
+     "photos": [
+      "DfPIj_QAo1J_f2",
+      "DfPIj_QAo1J_f5",
+      "DfPIj_QAo1J_f4",
+      "DfPIj_QAo1J_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfPIj_QAo1J_f2",
+    "DfPIj_QAo1J_f5",
+    "DfPIj_QAo1J_f4",
+    "DfPIj_QAo1J_f8"
+   ],
+   "source": "DfPIj_QAo1J",
+   "date": "2026-11-04",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-krupnaya-vyazka",
+   "cat": "skirts",
+   "fabric": "knit_cashmere",
+   "name": {
+    "ru": "Двойка крупной вязки: кардиган и юбка с запахом",
+    "kz": "Ірі тоқыма екілік: кардиган және орама юбка"
+   },
+   "price": 49000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Уют, который выглядит роскошно: кардиган и юбка с интересным скрытым запахом, крупная вязка с добавлением кашемира. Четыре расцветки: шоколад, айвори, кэмел, чёрный.",
+    "kz": "Сәнді көрінетін жайлылық: кардиган және жасырын орамалы юбка, кашемир қосылған ірі тоқыма. Төрт түс: шоколад, айвори, кэмел, қара."
+   },
+   "details": [
+    {
+     "ru": "Цвета: шоколад, айвори, кэмел, чёрный",
+     "kz": "Түстері: шоколад, айвори, кэмел, қара"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад",
+      "kz": "Шоколад"
+     },
+     "hex": "#3a2620",
+     "photos": [
+      "De31EhEgG2H_f3",
+      "De31EhEgG2H_f1",
+      "De31EhEgG2H_f5",
+      "De31EhEgG2H_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "De31EhEgG2H_f3",
+    "De31EhEgG2H_f1",
+    "De31EhEgG2H_f5",
+    "De31EhEgG2H_f7"
+   ],
+   "source": "De31EhEgG2H",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "dvoika-yubka-kardigan-sherst",
+   "cat": "skirts",
+   "fabric": "wool",
+   "name": {
+    "ru": "Двойка: кардиган и юбка макси, 88% шерсти",
+    "kz": "Екілік: кардиган және макси юбка, 88% жүн"
+   },
+   "price": 59000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Юбка макси со сборкой и кардиган на пуговицах из 88% шерсти — премиальная фактура и уют. В двух цветах: олива и синий.",
+    "kz": "88% жүннен жиналған макси юбка және түймелі кардиган — премиум фактура мен жайлылық. Екі түсте: зәйтүн және көк."
+   },
+   "details": [
+    {
+     "ru": "Цвета: олива, синий",
+     "kz": "Түстері: зәйтүн, көк"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Олива",
+      "kz": "Зәйтүн"
+     },
+     "hex": "#6f7258",
+     "photos": [
+      "De3veX1g61f_f2",
+      "De3veX1g61f_f1",
+      "De3veX1g61f_f5",
+      "De3veX1g61f_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "De3veX1g61f_f2",
+    "De3veX1g61f_f1",
+    "De3veX1g61f_f5",
+    "De3veX1g61f_f8"
+   ],
+   "source": "De3veX1g61f",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "plate-trikotazh-vyrezy",
+   "cat": "skirts",
+   "fabric": "knit",
+   "name": {
+    "ru": "Трикотажное платье с боковыми вырезами",
+    "kz": "Бүйір ойықтары бар трикотаж көйлек"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Прямой крой красиво подчёркивает силуэт, а два боковых выреза добавляют женственности. Минимализм, который притягивает взгляды.",
+    "kz": "Тік пішім силуэтті әдемі көрсетеді, ал екі бүйір ойығы әйелдік қосады. Назар аударатын минимализм."
+   },
+   "details": [
+    {
+     "ru": "S, M, L (42–48)",
+     "kz": "S, M, L (42–48)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "taupe",
+     "name": {
+      "ru": "Тауп",
+      "kz": "Тауп"
+     },
+     "hex": "#8f7c66",
+     "photos": [
+      "DfjSwsUgqn7_f5",
+      "DfjSwsUgqn7_f6",
+      "DfjSwsUgqn7_f8",
+      "DfjSwsUgqn7_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfjSwsUgqn7_f5",
+    "DfjSwsUgqn7_f6",
+    "DfjSwsUgqn7_f8",
+    "DfjSwsUgqn7_f9"
+   ],
+   "source": "DfjSwsUgqn7",
+   "date": "2026-11-11",
+   "isNew": false
+  },
+  {
+   "slug": "sviter-len-paietki",
+   "cat": "tops",
+   "fabric": "linen",
+   "name": {
+    "ru": "Свитер на молнии с мерцанием пайеток",
+    "kz": "Пайеткалы сыдырмалы свитер"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "44–52"
+   ],
+   "lead": {
+    "ru": "Свитер на замочке из 100% льна с деликатным мерцанием мелких пайеток — лёгкий, благородный и элегантный. В двух оттенках.",
+    "kz": "Ұсақ пайеткалары нәзік жылтылдайтын 100% зығырдан сыдырмалы свитер — жеңіл әрі талғампаз. Екі реңкте."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий",
+      "kz": "Қою көк"
+     },
+     "hex": "#24304e",
+     "photos": [
+      "DeHL4AIg46x_f4",
+      "DeHL4AIg46x_f2",
+      "DeHL4AIg46x_f6",
+      "DeHL4AIg46x_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeHL4AIg46x_f4",
+    "DeHL4AIg46x_f2",
+    "DeHL4AIg46x_f6",
+    "DeHL4AIg46x_f8"
+   ],
+   "source": "DeHL4AIg46x",
+   "date": "2026-10-03",
+   "isNew": false
+  },
+  {
+   "slug": "sviter-tsvety-dzhinsy",
+   "cat": "tops",
+   "fabric": "wool",
+   "name": {
+    "ru": "Свитер с цветочным жаккардом",
+    "kz": "Гүл жаккардты свитер"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Свитер из 100% шерсти с цветочным жаккардом — в образе с джинсами-трубами на средней посадке.",
+    "kz": "100% жүннен гүл жаккардты свитер — орта отырғызылған түтік джинсымен."
+   },
+   "details": [
+    {
+     "ru": "Джинсы-трубы: 42–50 (S–2XL)",
+     "kz": "Түтік джинсы: 42–50 (S–2XL)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевый",
+      "kz": "Бежевый"
+     },
+     "hex": "#d9c3a6",
+     "photos": [
+      "Df022kziLpZ_0",
+      "Df022kziLpZ_1",
+      "Df022kziLpZ_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Df022kziLpZ_0",
+    "Df022kziLpZ_1",
+    "Df022kziLpZ_2"
+   ],
+   "source": "Df022kziLpZ",
+   "date": "2026-11-17",
+   "isNew": false
+  },
+  {
+   "slug": "velvet-rubashka-bryuki",
+   "cat": "tops",
+   "fabric": "corduroy",
+   "name": {
+    "ru": "Вельветовая двойка: удлинённая рубашка и брюки",
+    "kz": "Вельвет екілік: ұзын жейде және шалбар"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Удлинённая рубашка и брючки на стильной посадке из мягкого вельвета. Остались последние размеры.",
+    "kz": "Жұмсақ вельветтен ұзартылған жейде мен сәнді шалбар. Соңғы өлшемдері қалды."
+   },
+   "details": [
+    {
+     "ru": "XL (48–50), 2XL (50–52)",
+     "kz": "XL (48–50), 2XL (50–52)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Олива",
+      "kz": "Зәйтүн"
+     },
+     "hex": "#6c6a4c",
+     "photos": [
+      "DfgmzQoAFGT_1",
+      "DfgmzQoAFGT_0",
+      "DfgmzQoAFGT_2",
+      "DfgmzQoAFGT_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfgmzQoAFGT_1",
+    "DfgmzQoAFGT_0",
+    "DfgmzQoAFGT_2",
+    "DfgmzQoAFGT_3"
+   ],
+   "source": "DfgmzQoAFGT",
+   "date": "2026-11-10",
+   "isNew": false
+  },
+  {
+   "slug": "bryuki-transformery",
+   "cat": "tops",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Брюки-трансформеры",
+    "kz": "Трансформер шалбар"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Регулируемые закрепки снизу: застёгиваем — силуэт алладинов, расстёгиваем — свободный широкий крой. Средняя посадка, удобно с ремнём.",
+    "kz": "Етегінде реттелетін бекіткіштер: түймелесең — алладин силуэті, ағытсаң — кең еркін пішім. Орта отырғызу, белдікпен ыңғайлы."
+   },
+   "details": [
+    {
+     "ru": "S–2XL (42–48, 50)",
+     "kz": "S–2XL (42–48, 50)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный",
+      "kz": "Қара"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DfWwrhdgHjQ_1L",
+      "DfWwrhdgHjQ_1R"
+     ]
+    },
+    {
+     "id": "camel",
+     "name": {
+      "ru": "Кэмел",
+      "kz": "Кэмел"
+     },
+     "hex": "#a9845a",
+     "photos": [
+      "DfWwrhdgHjQ_0L",
+      "DfWwrhdgHjQ_0R"
+     ]
+    }
+   ],
+   "photos": [
+    "DfWwrhdgHjQ_1L",
+    "DfWwrhdgHjQ_1R",
+    "DfWwrhdgHjQ_0L",
+    "DfWwrhdgHjQ_0R"
+   ],
+   "source": "DfWwrhdgHjQ",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "sviter-poloska",
+   "cat": "tops",
+   "fabric": "wool",
+   "name": {
+    "ru": "Свитер в полоску",
+    "kz": "Жолақты свитер"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Свитер из 100% шерсти в полоску с контрастной окантовкой — в образе с корейскими джинсами цвета айвори.",
+    "kz": "Контраст жиекті 100% жүн жолақты свитер — айвори түсті корей джинсымен."
+   },
+   "details": [
+    {
+     "ru": "Джинсы — айвори и светло-серый",
+     "kz": "Джинсы — айвори және ашық сұр"
+    }
+   ],
+   "colors": [
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Бордо и молочный",
+      "kz": "Бордо және сүт түсті"
+     },
+     "hex": "#7b2a33",
+     "photos": [
+      "DfWr334gFM0_0",
+      "DfWr334gFM0_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfWr334gFM0_0",
+    "DfWr334gFM0_1"
+   ],
+   "source": "DfWr334gFM0",
+   "date": "2026-11-07",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "down": {
+   "ru": "Пух",
+   "kz": "Мамық"
+  },
+  "cashmere_down": {
+   "ru": "Кашемир и гусиный пух",
+   "kz": "Кашемир және қаз мамығы"
+  },
+  "alpaca": {
+   "ru": "Шерсть и альпака",
+   "kz": "Жүн және альпака"
+  },
+  "wool_cashmere": {
+   "ru": "Шерсть и кашемир",
+   "kz": "Жүн және кашемир"
+  },
+  "wool": {
+   "ru": "Шерсть",
+   "kz": "Жүн"
+  },
+  "wool_blend": {
+   "ru": "С добавлением шерсти",
+   "kz": "Жүн қосылған"
+  },
+  "cashmere": {
+   "ru": "100% кашемир",
+   "kz": "100% кашемир"
+  },
+  "silk": {
+   "ru": "100% шёлк",
+   "kz": "100% жібек"
+  },
+  "corduroy": {
+   "ru": "Вельвет",
+   "kz": "Вельвет"
+  },
+  "eco_leather": {
+   "ru": "Эко-кожа",
+   "kz": "Эко-былғары"
+  },
+  "wool_lurex": {
+   "ru": "Шерсть и люрекс",
+   "kz": "Жүн және люрекс"
+  },
+  "wool_angora": {
+   "ru": "Шерсть и ангора",
+   "kz": "Жүн және ангора"
+  },
+  "knit_cashmere": {
+   "ru": "Вязка с кашемиром",
+   "kz": "Кашемир қосылған тоқыма"
+  },
+  "knit": {
+   "ru": "Трикотаж",
+   "kz": "Трикотаж"
+  },
+  "linen": {
+   "ru": "Лён с пайетками",
+   "kz": "Пайеткалы зығыр"
+  },
+  "denim": {
+   "ru": "Деним",
+   "kz": "Деним"
+  },
+  "cotton": {
+   "ru": "Хлопок",
+   "kz": "Мақта"
+  }
+ },
+ "cats": [
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Верхняя одежда",
+    "kz": "Сырт киім"
+   },
+   "lead": {
+    "ru": "Пальто, кейпы, тренчи, пуховики",
+    "kz": "Пальто, кейп, тренч, пуховик"
+   },
+   "cover": "DeRhadOA_Kt_f9"
+  },
+  {
+   "id": "suits",
+   "name": {
+    "ru": "Костюмы и двойки",
+    "kz": "Костюмдер мен екіліктер"
+   },
+   "lead": {
+    "ru": "Кашемир, шерсть, шёлк, вельвет",
+    "kz": "Кашемир, жүн, жібек, вельвет"
+   },
+   "cover": "Df1g2QTgA7C_f2"
+  },
+  {
+   "id": "skirts",
+   "name": {
+    "ru": "Платья и комплекты с юбкой",
+    "kz": "Көйлек және юбкалы жиынтық"
+   },
+   "lead": {
+    "ru": "Крупная вязка и мягкий трикотаж",
+    "kz": "Ірі тоқыма және жұмсақ трикотаж"
+   },
+   "cover": "De31EhEgG2H_f3"
+  },
+  {
+   "id": "tops",
+   "name": {
+    "ru": "Свитера и брюки",
+    "kz": "Свитер мен шалбар"
+   },
+   "lead": {
+    "ru": "База на каждый день",
+    "kz": "Күнделікті база"
+   },
+   "cover": "DeHL4AIg46x_f4"
+  }
+ ],
+ "ed": {
+  "DeRhadOA_Kt_f9": [
+   720,
+   1280
+  ],
+  "De_g5cqAO1__f5": [
+   720,
+   1280
+  ],
+  "Dfab6D3gqZE_f4": [
+   720,
+   1280
+  ],
+  "Df1g2QTgA7C_f2": [
+   720,
+   1280
+  ],
+  "DfzDldqg7Xn_f6": [
+   720,
+   1280
+  ],
+  "DeyVcd5g767_f0": [
+   720,
+   1280
+  ],
+  "DgZ2pk3gY15_f4": [
+   720,
+   1280
+  ],
+  "DerARArgexG_f1": [
+   720,
+   1280
+  ],
+  "De1oYCmge0u_f2": [
+   720,
+   1280
+  ],
+  "De31EhEgG2H_f3": [
+   720,
+   1280
+  ],
+  "DfPIj_QAo1J_f5": [
+   720,
+   1280
+  ],
+  "DfPIj_QAo1J_f2": [
+   720,
+   1280
+  ],
+  "Df2vZJDAj86_f7": [
+   720,
+   1280
+  ],
+  "DgUzRYOASem_f8": [
+   720,
+   1280
+  ],
+  "DeHL4AIg46x_f4": [
+   720,
+   1280
+  ],
+  "DerARArgexG_f8": [
+   720,
+   1280
+  ],
+  "De3veX1g61f_f2": [
+   720,
+   1280
+  ],
+  "DeyVcd5g767_f2": [
+   720,
+   1280
+  ],
+  "Dfy6jvPgIG8_f8": [
+   720,
+   1280
+  ]
+ }
+}
