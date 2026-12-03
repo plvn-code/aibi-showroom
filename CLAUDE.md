@@ -5,7 +5,7 @@ Client: Instagram @aibi_showroom («Aibi | Fashion showroom | Almaty», 12,5K). 
 Kaspi Red / Kaspi Рассрочка, delivery across Kazakhstan, order-from-catalogue by air cargo (1–4,5 days, 100% prepay).
 Their captions name luxury houses (LP, BC, MMara…) — **never use those names on the site**; frames with brand overlays
 are cropped (FOCUS in catalog.py) or skipped. Brief 2026-12-02: white onebyone.ua style, **Russian + Kazakh** (`/kz`),
-photos from the last ~3 months. Port **3062**, Chrome. Folder `~/Desktop/aibi`. Not on GitHub/Vercel yet.
+photos from the last ~3 months. Port **3062**, Chrome. Folder `~/Desktop/aibi`. GitHub **plvn-code/aibi-showroom** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **aibi-showroom** → https://aibi-showroom.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> aibi-showroom aibi-showroom`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> aibi-showroom.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
